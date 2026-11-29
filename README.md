@@ -25,5 +25,43 @@ A real-time, voice-enabled technical mock interview platform powered by **FastAP
 ├── requirements.txt   # Python dependencies
 ├── .gitignore         # Excludes .env and virtual environment files
 └── .env               # Environment variables (not tracked in Git)
+```
 
 
+SETUP AND INSTALLATION
+1)Clone the repository:
+
+Bash
+git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
+cd <your-repo-name>
+
+2)Create and activate a virtual environment:
+
+Bash
+python -m venv venv
+# Windows:
+venv\Scripts\activate
+# macOS/Linux:
+source venv/bin/activate
+
+3)Install dependencies:
+
+Bash
+pip install -r requirements.txt
+
+4)Configure your environment variables:
+Create a .env file in the root directory and add your Gemini API key:
+
+Code snippet
+GEMINI_API_KEY=your_gemini_api_key_here
+
+RUNNING THE APPLICATION 
+1)Start the Uvicorn development server:
+
+Bash
+uvicorn main:app --reload
+2)Open Google Chrome or Microsoft Edge (required for Web Speech API microphone support) and navigate to:
+
+Plaintext
+http://127.0.0.1:8000
+3)Select an interview topic, click Start Interview, write code in the right-hand editor, and use Speak Answer or the text box to respond. Click End & Get Scorecard when finished.
