@@ -26,38 +26,52 @@ A real-time, voice-enabled technical mock interview platform powered by **FastAP
 ├── .gitignore         # Excludes .env and virtual environment files
 └── .env               # Environment variables (not tracked in Git)
 ```
+## Setup & Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/<your-username>/<your-repo-name>.git
+   cd <your-repo-name>
+   ```
+
+2. **Create and activate a virtual environment:**
+   ```bash
+   python -m venv venv
+   ```
+   * **Windows:**
+     ```bash
+     venv\Scripts\activate
+     ```
+   * **macOS / Linux:**
+     ```bash
+     source venv/bin/activate
+     ```
+
+3. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Configure your environment variables:**
+   Create a `.env` file in the root directory and add your Gemini API key:
+   ```env
+   GEMINI_API_KEY=your_gemini_api_key_here
+   ```
+
+## Running the Application
+
+1. **Start the Uvicorn development server:**
+   ```bash
+   uvicorn main:app --reload
+   ```
+
+2. **Open the app in your browser:**
+   Navigate to `http://127.0.0.1:8000` using **Google Chrome** or **Microsoft Edge** (recommended for Web Speech API microphone support).
+
+3. **Run your mock interview:**
+   * Select an interview topic from the top dropdown and click **Start Interview**.
+   * Write your solution in the live code editor on the right while explaining your thought process via **Speak Answer** or the text box.
+   * Click **Send Response + Code** after each turn, and select **End & Get Scorecard** when finished to view your final evaluation.
 
 
-SETUP AND INSTALLATION
-1)Clone the repository:
-Bash
-git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-cd <your-repo-name>
-
-2)Create and activate a virtual environment:
-Bash
-python -m venv venv
-Windows:
-venv\Scripts\activate
-macOS/Linux:
-source venv/bin/activate
-
-3)Install dependencies:
-Bash
-pip install -r requirements.txt
-
-4)Configure your environment variables:
-Create a .env file in the root directory and add your Gemini API key:
-Code snippet
-GEMINI_API_KEY=your_gemini_api_key_here
-
-RUNNING THE APPLICATION 
-1)Start the Uvicorn development server:
-Bash
-uvicorn main:app --reload
-
-2)Open Google Chrome or Microsoft Edge (required for Web Speech API microphone support) and navigate to:
-Plaintext
-http://127.0.0.1:8000
-
-3)Select an interview topic, click Start Interview, write code in the right-hand editor, and use Speak Answer or the text box to respond. Click End & Get Scorecard when finished.
+ew topic, click Start Interview, write code in the right-hand editor, and use Speak Answer or the text box to respond. Click End & Get Scorecard when finished.
