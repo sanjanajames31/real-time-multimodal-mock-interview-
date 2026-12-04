@@ -62,8 +62,9 @@ A real-time, voice-enabled technical mock interview platform powered by **FastAP
 
 1. **Start the Uvicorn development server:**
    ```bash
+   python -m uvicorn main:app --reload
    uvicorn main:app --reload
-   ```
+   
 
 2. **Open the app in your browser:**
    Navigate to `http://127.0.0.1:8000` using **Google Chrome** or **Microsoft Edge** (recommended for Web Speech API microphone support).
